@@ -342,8 +342,6 @@ export function ContactSection({ standalone = true }: ContactSectionProps) {
             </div>
           ) : (
             <form
-              action="https://formspree.io/f/xvoeggne"
-              method="POST"
               onSubmit={handleSubmit}
               className="space-y-5"
             >

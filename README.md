@@ -28,14 +28,16 @@ This is the production portfolio website of **Tushar Basak**, highlighting dual 
 
 ## 🚀 Live Deployment
 
-🌐 **Production Vercel URL**: [https://tusharbasak.vercel.app/](https://tusharbasak.vercel.app/)  
-🔗 **Link in Bio**: [https://tusharbasak97.github.io/link-in-bio-website-dark/](https://tusharbasak97.github.io/link-in-bio-website-dark/)
+🌐 **Production Vercel URL**: [https://tusharbasak.vercel.app/](https://tusharbasak.vercel.app/) ([https://bit.ly/tusharwebsite](https://bit.ly/tusharwebsite))  
+🔗 **Link in Bio**: [https://tusharbasak97.github.io/link-in-bio-website-dark/](https://tusharbasak97.github.io/link-in-bio-website-dark/)  
+📄 **Resume (CV)**: [https://tusharbasak.vercel.app/assets/resume.pdf](https://tusharbasak.vercel.app/assets/resume.pdf) ([https://bit.ly/basakcv](https://bit.ly/basakcv))  
+🛡️ **Tata Strive Certificate**: [https://tusharbasak.vercel.app/assets/Strive.pdf](https://tusharbasak.vercel.app/assets/Strive.pdf) ([https://bit.ly/4fPXOYz](https://bit.ly/4fPXOYz))
 
 ## 💻 Featured Projects
 
-### 🔐 Password Generator (PassG) — Security Tool
-Advanced cryptographically secure password generator featuring entropy calculation, XKCD-style memorable passwords, and sanitization modes.
-- **Tech**: HTML5, CSS3, JavaScript, Web Crypto API
+### 🔐 PassG — Password Generator (v2.0.0) — Security Tool
+Air-gapped Web Crypto credential suite featuring exact inclusion-exclusion entropy, EFF/BIP-39 passphrases, Developer Secrets, Username Studio, offline audit + opt-in HIBP k-Anonymity, and an AES-256-GCM encrypted vault.
+- **Tech**: TypeScript, Vite, OKLCH CSS, Web Crypto API, PWA, Vitest
 - [Live Demo](https://pass-g-kohl.vercel.app) | [Source Code](https://github.com/tusharbasak97/passG)
 
 ### 🍅 TodoPomo — Productivity Application
@@ -50,18 +52,33 @@ Responsive browser-based game featuring clean UI mechanics and smooth animations
 
 ### 📿 BVDB — Spiritual E-Commerce Platform
 High-end e-commerce experience dedicated to authentic Vedic beads with a dark premium aesthetic.
-- **Tech**: Next.js, React, Tailwind CSS
-- [Live Demo](https://bvdb.vercel.app/)
+- **Tech**: HTML5, CSS3 (OKLCH), Vanilla JavaScript, GSAP
+- [Live Demo](https://bvdb.vercel.app/) | [Source Code](https://github.com/tusharbasak97/bvdb)
 
 ### 💨 The Vayu Project — Health-Tech D2C Landing Page
 High-conversion, sleek digital storefront for a modern health-tech brand featuring interactive UI components.
-- **Tech**: Next.js, React, Tailwind CSS
-- [Live Demo](https://vayu-azure.vercel.app/)
+- **Tech**: HTML5, Modular CSS3 (OKLCH), Vanilla JavaScript
+- [Live Demo](https://vayu-azure.vercel.app/) | [Source Code](https://github.com/tusharbasak97/vayu)
 
 ### 🏭 Sapna Trading — Industrial B2B Platform
 Comprehensive industrial trading platform featuring specialized product catalogs for B2B enterprise clients.
-- **Tech**: Next.js, React, Tailwind CSS
+- **Tech**: HTML5, CSS3 (OKLCH), Vanilla ES6 JavaScript
 - [Live Demo](https://st-plum.vercel.app/)
+
+### 🎧 AuraStream — Focus Audio Challenge & Audiobook PWA
+Zero-server, privacy-first local audio streamer and Pomodoro focus companion powered by a dual-deck Float64 AudioWorklet engine and IndexedDB persistence.
+- **Tech**: HTML5, CSS3 (OKLCH), Vanilla ES2020+, Web Audio API, IndexedDB, PWA
+- [Live Demo](https://aurastream-cyan.vercel.app/) | [Source Code](https://github.com/tusharbasak97/AuraStream)
+
+### 🎆 New Year Interactive Celebration — Creative Web App
+Dual-canvas interactive fireworks and countdown experience with Web Crypto randomness and procedural Web Audio synthesis.
+- **Tech**: HTML5 Canvas, CSS3 (OKLCH), Vanilla JavaScript, Web Audio API
+- [Source Code](https://github.com/tusharbasak97/NewYear)
+
+### ⚡ Elyvix // Genesis — Sovereign Cloud & Cyber Academy
+Next-generation platform for Cloud Engineering, Network Automation, and Offensive Cyber Operations.
+- **Tech**: Next.js 15, React 19, TypeScript, Tailwind CSS v4, Three.js
+- [Live Site](https://elyvix.in) | [Source Code](https://github.com/tusharbasak97/elyvix)
 
 ## 🛠️ Tech Stack & Architecture
 

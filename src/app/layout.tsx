@@ -110,7 +110,7 @@ export const metadata: Metadata = {
     siteName: "Tushar Basak Cybersecurity Portfolio",
     title: "Tushar Basak - Expert Cybersecurity Analyst | SOC Analyst | Penetration Tester | Ethical Hacker",
     description:
-      "Expert Cybersecurity Analyst & SOC Analyst specializing in penetration testing, ethical hacking, threat hunting, vulnerability management, SIEM, incident response, cloud security (AWS, Azure, GCP), and security compliance. Certified in CEH, OSCP, CISSP, CompTIA Security+.",
+      "Cybersecurity Analyst & SOC Analyst trained at Tata Strive | SAP India, specializing in penetration testing, ethical hacking, threat hunting, vulnerability management, SIEM, incident response, cloud security (AWS, Azure, GCP), and security compliance. Pursuing CompTIA Security+, CISSP, GSEC, eJPT, and OSCP.",
     images: [
       {
         url: "https://tusharbasak.vercel.app/assets/images/hero.webp",
@@ -122,10 +122,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tushar Basak - Expert Cybersecurity Analyst | SOC Analyst | Penetration Tester",
+    title: "Tushar Basak - Cybersecurity Analyst | SOC Analyst | Penetration Tester",
     description:
-      "Expert Cybersecurity Analyst & SOC Analyst specializing in penetration testing, ethical hacking, threat hunting, vulnerability management, SIEM, incident response, cloud security (AWS, Azure, GCP), and security compliance.",
-    creator: "@tusharbasak97",
+      "Cybersecurity Analyst & SOC Analyst specializing in penetration testing, ethical hacking, threat hunting, vulnerability management, SIEM, incident response, cloud security (AWS, Azure, GCP), and security compliance.",
     images: ["https://tusharbasak.vercel.app/assets/images/hero.webp"],
   },
   icons: {
@@ -205,7 +204,7 @@ const jsonLdData = [
           "@type": "Organization",
           "name": "Swami Vivekananda Subharti University"
         },
-        "dateCreated": "2020"
+        "dateCreated": "2019"
       },
       {
         "@type": "EducationalOccupationalCredential",
@@ -214,14 +213,16 @@ const jsonLdData = [
           "@type": "Organization",
           "name": "Tata Strive | SAP India"
         },
-        "dateCreated": "2024-09-15"
+        "dateCreated": "2024-09-07"
       }
     ],
-    "worksFor": [
+    "hasOccupation": [
       {
-        "@type": "Organization",
-        "name": "Secure Life HR Service Private Ltd",
-        "jobTitle": "IT Support Engineer"
+        "@type": "Role",
+        "roleName": "IT Support Engineer",
+        "startDate": "2024-10",
+        "endDate": "2026-08",
+        "description": "Managed core networking, VLANs, VPNs, firewall configuration, and endpoint security at Secure Life HR Service Private Ltd."
       }
     ],
     "sameAs": [

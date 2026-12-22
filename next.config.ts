@@ -3,9 +3,9 @@ import type { NextConfig } from "next";
 const contentSecurityPolicy = `
   default-src 'self';
   script-src 'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com;
-  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+  style-src 'self' 'unsafe-inline';
   img-src 'self' blob: data: https:;
-  font-src 'self' data: https://fonts.gstatic.com;
+  font-src 'self' data:;
   connect-src 'self' https://challenges.cloudflare.com;
   media-src 'self' blob: data:;
   frame-src 'self' https://challenges.cloudflare.com;

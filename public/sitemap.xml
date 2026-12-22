@@ -43,6 +43,21 @@
       <image:title>Sapna Trading - Industrial B2B Platform</image:title>
       <image:caption>Comprehensive industrial trading website featuring specialized product categories for B2B clients</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://tusharbasak.vercel.app/assets/images/portfolio/new-year.webp</image:loc>
+      <image:title>New Year Interactive Celebration - Creative Web App</image:title>
+      <image:caption>Dual-canvas interactive fireworks and countdown experience with Web Crypto randomness and procedural Web Audio synthesis</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tusharbasak.vercel.app/assets/images/portfolio/aurastream.webp</image:loc>
+      <image:title>AuraStream - Focus Audio Challenge &amp; Audiobook PWA</image:title>
+      <image:caption>Zero-server local audiobook &amp; focus audio player with Float64 AudioWorklet dual-deck crossfading and IndexedDB persistence</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tusharbasak.vercel.app/assets/images/portfolio/elyvix.webp</image:loc>
+      <image:title>Elyvix // Genesis - Sovereign Cloud &amp; Cyber Academy</image:title>
+      <image:caption>Next-generation platform for Cloud Engineering, Network Automation, and Offensive Cyber Operations</image:caption>
+    </image:image>
   </url>
 
   <!-- Professional Resume Document -->

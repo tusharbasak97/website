@@ -94,7 +94,7 @@ export const personalInfo: PersonalInfo = {
   degree: "MCA [PG]",
   location: "India",
   resumeUrl: "/assets/resume.pdf",
-  hireMeUrl: "https://bit.ly/basaklinkedin",
+  hireMeUrl: "https://www.linkedin.com/in/tusharbasak97/",
   avatarUrl: "/assets/images/hero.webp",
 };
 
@@ -212,10 +212,10 @@ export const certificates: Certificate[] = [
 export const projects: Project[] = [
   {
     id: "project-passg",
-    title: "Password Generator",
+    title: "PassG — Password Generator",
     category: "Security Tool",
     description:
-      "Advanced password generator featuring entropy calculation, XKCD passwords, and sanitization modes.",
+      "Air-gapped Web Crypto credential suite (v2.0.0) featuring exact inclusion-exclusion entropy, EFF/BIP-39 passphrases, Developer Secrets, Username Studio, offline audit + HIBP, and AES-256-GCM vault.",
     imageUrl: "/assets/images/portfolio/password-generator.webp",
     videoUrl: "/assets/images/portfolio/password-generator.webm",
     posterUrl: "/assets/images/portfolio/password-generator-poster.webp",
@@ -256,6 +256,7 @@ export const projects: Project[] = [
     videoUrl: "/assets/images/portfolio/bvdb.webm",
     posterUrl: "/assets/images/portfolio/bvdb-poster.webp",
     liveUrl: "https://bvdb.vercel.app/",
+    githubUrl: "https://github.com/tusharbasak97/bvdb",
   },
   {
     id: "project-vayu",
@@ -267,6 +268,7 @@ export const projects: Project[] = [
     videoUrl: "/assets/images/portfolio/vayu-azure.webm",
     posterUrl: "/assets/images/portfolio/vayu-azure-poster.webp",
     liveUrl: "https://vayu-azure.vercel.app/",
+    githubUrl: "https://github.com/tusharbasak97/vayu",
   },
   {
     id: "project-sapna",
@@ -279,18 +281,49 @@ export const projects: Project[] = [
     posterUrl: "/assets/images/portfolio/st-plum-poster.webp",
     liveUrl: "https://st-plum.vercel.app/",
   },
+  {
+    id: "project-newyear",
+    title: "New Year Interactive Celebration",
+    category: "Creative Web App",
+    description:
+      "Dual-canvas interactive fireworks and countdown experience with Web Crypto randomness and procedural Web Audio synthesis.",
+    imageUrl: "/assets/images/portfolio/new-year.webp",
+    videoUrl: "/assets/images/portfolio/new-year.webm",
+    posterUrl: "/assets/images/portfolio/new-year-poster.webp",
+    githubUrl: "https://github.com/tusharbasak97/NewYear",
+  },
+  {
+    id: "project-aurastream",
+    title: "AuraStream",
+    category: "Audio PWA",
+    description:
+      "Zero-server local audiobook & focus audio challenge player with Float64 AudioWorklet dual-deck crossfade, IndexedDB storage, Player Lock, and Pomodoro timer.",
+    imageUrl: "/assets/images/portfolio/aurastream.webp",
+    liveUrl: "https://aurastream-cyan.vercel.app/",
+    githubUrl: "https://github.com/tusharbasak97/AuraStream",
+  },
+  {
+    id: "project-elyvix",
+    title: "Elyvix // Genesis",
+    category: "Cloud & Cyber Platform",
+    description:
+      "Next-generation sovereign academy platform for Cloud Engineering, Network Automation, and Offensive Cyber Operations.",
+    imageUrl: "/assets/images/portfolio/elyvix.webp",
+    liveUrl: "https://elyvix.in",
+    githubUrl: "https://github.com/tusharbasak97/elyvix",
+  },
 ];
 
 export const socialLinks: SocialLink[] = [
   {
     platform: "GitHub",
-    url: "https://bit.ly/basakgithub",
+    url: "https://github.com/tusharbasak97/",
     icon: "github",
     label: "Visit Tushar Basak's GitHub Profile",
   },
   {
     platform: "LinkedIn",
-    url: "https://bit.ly/basaklinkedin",
+    url: "https://www.linkedin.com/in/tusharbasak97/",
     icon: "linkedin",
     label: "Connect with Tushar Basak on LinkedIn",
   },

@@ -24,6 +24,8 @@
 .DS_Store
 *.pem
 *.pdf
+!public/assets/resume.pdf
+!public/assets/Strive.pdf
 
 # debug
 npm-debug.log*
