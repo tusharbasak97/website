@@ -63,7 +63,7 @@ High-conversion, sleek digital storefront for a modern health-tech brand featuri
 ### 🏭 Sapna Trading — Industrial B2B Platform
 Comprehensive industrial trading platform featuring specialized product catalogs for B2B enterprise clients.
 - **Tech**: HTML5, CSS3 (OKLCH), Vanilla ES6 JavaScript
-- [Live Demo](https://st-plum.vercel.app/)
+- [Live Demo](https://st-plum.vercel.app/) | [Source Code](https://github.com/tusharbasak97/st)
 
 ### 🎧 AuraStream — Focus Audio Challenge & Audiobook PWA
 Zero-server, privacy-first local audio streamer and Pomodoro focus companion powered by a dual-deck Float64 AudioWorklet engine and IndexedDB persistence.
@@ -73,7 +73,7 @@ Zero-server, privacy-first local audio streamer and Pomodoro focus companion pow
 ### 🎆 New Year Interactive Celebration — Creative Web App
 Dual-canvas interactive fireworks and countdown experience with Web Crypto randomness and procedural Web Audio synthesis.
 - **Tech**: HTML5 Canvas, CSS3 (OKLCH), Vanilla JavaScript, Web Audio API
-- [Source Code](https://github.com/tusharbasak97/NewYear)
+- [Live Demo](https://new-year-delta-eight.vercel.app/) | [Source Code](https://github.com/tusharbasak97/NewYear)
 
 ### ⚡ Elyvix // Genesis — Sovereign Cloud & Cyber Academy
 Next-generation platform for Cloud Engineering, Network Automation, and Offensive Cyber Operations.

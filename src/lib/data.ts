@@ -280,6 +280,7 @@ export const projects: Project[] = [
     videoUrl: "/assets/images/portfolio/st-plum.webm",
     posterUrl: "/assets/images/portfolio/st-plum-poster.webp",
     liveUrl: "https://st-plum.vercel.app/",
+    githubUrl: "https://github.com/tusharbasak97/st",
   },
   {
     id: "project-newyear",
@@ -290,6 +291,7 @@ export const projects: Project[] = [
     imageUrl: "/assets/images/portfolio/new-year.webp",
     videoUrl: "/assets/images/portfolio/new-year.webm",
     posterUrl: "/assets/images/portfolio/new-year-poster.webp",
+    liveUrl: "https://new-year-delta-eight.vercel.app/",
     githubUrl: "https://github.com/tusharbasak97/NewYear",
   },
   {
