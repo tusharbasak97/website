@@ -10,6 +10,7 @@ import {
   faUser,
   faCertificate,
   faCodeFork,
+  faTerminal,
   faEnvelope,
 } from "@fortawesome/free-solid-svg-icons";
 import { useLenis } from "@/components/providers/lenis-provider";
@@ -20,6 +21,7 @@ const iconMap: Record<string, typeof faHome> = {
   user: faUser,
   certificate: faCertificate,
   "code-fork": faCodeFork,
+  terminal: faTerminal,
   envelope: faEnvelope,
 };
 
@@ -112,7 +114,7 @@ export function Navbar() {
 
   // Realtime scroll spy for active section highlighting
   useEffect(() => {
-    const sectionIds = ["home", "about", "certificates", "portfolio", "contact"];
+    const sectionIds = ["home", "about", "certificates", "portfolio", "terminal", "contact"];
     let rafId: number | null = null;
 
     const updateActiveSection = () => {

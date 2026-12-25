@@ -20,6 +20,7 @@ export interface PersonalInfo {
 export interface Skill {
   name: string;
   percentage: number;
+  tools?: string;
 }
 
 export interface TimelineEntry {
@@ -114,10 +115,46 @@ export const typingStrings: string[] = [
 ];
 
 export const skills: Skill[] = [
-  { name: "Python", percentage: 96 },
-  { name: "Bash", percentage: 90 },
-  { name: "Shell", percentage: 85 },
-  { name: "Cloud", percentage: 90 },
+  {
+    name: "Network Security",
+    percentage: 90,
+    tools: "VLANs · VPN · Firewalls · DNS/DHCP",
+  },
+  {
+    name: "Packet Analysis & Recon",
+    percentage: 90,
+    tools: "Wireshark · Nmap · tcpdump",
+  },
+  {
+    name: "Linux & Kali Systems",
+    percentage: 90,
+    tools: "Ubuntu · Kali · Shell · Permissions",
+  },
+  {
+    name: "Python & Bash Scripting",
+    percentage: 92,
+    tools: "Python · Bash · Security Automation",
+  },
+  {
+    name: "Endpoint Hardening",
+    percentage: 88,
+    tools: "Windows 10/11 · Access Control · SOPs",
+  },
+  {
+    name: "Web App Security",
+    percentage: 84,
+    tools: "Burp Suite · OWASP · Security Headers",
+  },
+  {
+    name: "Vulnerability Assessment",
+    percentage: 80,
+    tools: "Nessus · Metasploit · Port Audits",
+  },
+  {
+    name: "SIEM & Log Triage",
+    percentage: 78,
+    tools: "Splunk/ELK Basics · Wazuh · Alerting",
+  },
 ];
 
 export const educationTimeline: TimelineEntry[] = [
@@ -149,7 +186,7 @@ export const experienceTimeline: TimelineEntry[] = [
   },
   {
     period: "Jan'23 - May'24",
-    title: "Technical Consultant",
+    title: "Security Consultant",
     organization: "Secure Life HR Service Private Ltd.",
     description:
       "Operated and supported enterprise workflows using SAP tools, assisting with daily data management, system transactions, and functional troubleshooting. Collaborated with teams to resolve application issues, streamline desk operations, assist with software deployment, system configuration, and user onboarding.",
@@ -348,6 +385,17 @@ export const navItems = [
   { label: "About", href: "#about", icon: "user" },
   { label: "Certificates", href: "#certificates", icon: "certificate" },
   { label: "Projects", href: "#portfolio", icon: "code-fork" },
+  { label: "Terminal", href: "#terminal", icon: "terminal" },
   { label: "Contact", href: "#contact", icon: "envelope" },
+];
+
+export const keyboardShortcuts = [
+  { keys: ["g", "h"], label: "Go to Home", action: "#home" },
+  { keys: ["g", "a"], label: "Go to About", action: "#about" },
+  { keys: ["g", "c"], label: "Go to Certificates", action: "#certificates" },
+  { keys: ["g", "p"], label: "Go to Projects", action: "#portfolio" },
+  { keys: ["g", "t"], label: "Go to Terminal", action: "#terminal" },
+  { keys: ["g", "x"], label: "Go to Contact", action: "#contact" },
+  { keys: ["?"], label: "Show Shortcuts", action: "shortcuts" },
 ];
 

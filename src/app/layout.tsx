@@ -92,6 +92,12 @@ export const metadata: Metadata = {
   authors: [{ name: "Tushar Basak", url: "https://tusharbasak.vercel.app/" }],
   creator: "Tushar Basak",
   publisher: "Tushar Basak",
+  category: "technology",
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
   robots: {
     index: true,
     follow: true,
@@ -105,17 +111,20 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "profile",
+    firstName: "Tushar",
+    lastName: "Basak",
+    username: "tusharbasak97",
     locale: "en_US",
     url: "https://tusharbasak.vercel.app/",
     siteName: "Tushar Basak Cybersecurity Portfolio",
-    title: "Tushar Basak - Expert Cybersecurity Analyst | SOC Analyst | Penetration Tester | Ethical Hacker",
+    title: "Tushar Basak - Cybersecurity Analyst, SOC Analyst & Web Developer",
     description:
-      "Cybersecurity Analyst & SOC Analyst trained at Tata Strive | SAP India, specializing in penetration testing, ethical hacking, threat hunting, vulnerability management, SIEM, incident response, cloud security (AWS, Azure, GCP), and security compliance. Pursuing CompTIA Security+, CISSP, GSEC, eJPT, and OSCP.",
+      "Cybersecurity Analyst & SOC Analyst trained at Tata Strive | SAP India, specializing in penetration testing, ethical hacking, threat hunting, vulnerability management, SIEM, incident response, cloud security (AWS, Azure, GCP), and security compliance. Targeting CompTIA Security+, CISSP, GSEC, eJPT, and OSCP.",
     images: [
       {
         url: "https://tusharbasak.vercel.app/assets/images/hero.webp",
-        width: 1200,
-        height: 630,
+        width: 1024,
+        height: 1229,
         alt: "Tushar Basak - Cybersecurity Analyst Profile Picture",
       },
     ],
@@ -125,7 +134,13 @@ export const metadata: Metadata = {
     title: "Tushar Basak - Cybersecurity Analyst | SOC Analyst | Penetration Tester",
     description:
       "Cybersecurity Analyst & SOC Analyst specializing in penetration testing, ethical hacking, threat hunting, vulnerability management, SIEM, incident response, cloud security (AWS, Azure, GCP), and security compliance.",
-    images: ["https://tusharbasak.vercel.app/assets/images/hero.webp"],
+    creator: "@tusharbasak97",
+    images: [
+      {
+        url: "https://tusharbasak.vercel.app/assets/images/hero.webp",
+        alt: "Tushar Basak - Cybersecurity Analyst Profile Picture",
+      },
+    ],
   },
   icons: {
     icon: [
@@ -143,126 +158,179 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: "https://tusharbasak.vercel.app/",
+    languages: {
+      "en-US": "https://tusharbasak.vercel.app/",
+    },
   },
 };
 
-const jsonLdData = [
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Tushar Basak",
-    "alternateName": "CyberBasak",
-    "jobTitle": "Cybersecurity Analyst | SOC Analyst | Penetration Tester | Ethical Hacker",
-    "description":
-      "Expert Cybersecurity Analyst and SOC Analyst specializing in penetration testing, ethical hacking, threat hunting, vulnerability management, SIEM operations, incident response, malware analysis, digital forensics, cloud security (AWS, Azure, GCP), network security, application security, and security compliance (HIPAA, GDPR, ISO 27001, PCI-DSS, NIST)",
-    "url": "https://tusharbasak.vercel.app/",
-    "image": "https://tusharbasak.vercel.app/assets/images/hero.webp",
-    "birthDate": "1997-10-02",
-    "nationality": "Indian",
-    "address": {
-      "@type": "PostalAddress",
-      "addressCountry": "IN",
-      "addressRegion": "India",
-    },
-    "email": "tusharbasak97@gmail.com",
-    "telephone": "+91-8299312126",
-    "knowsAbout": [
-      "Cybersecurity Analyst",
-      "Penetration Testing",
-      "Ethical Hacking",
-      "Threat Hunting",
-      "Vulnerability Management",
-      "SIEM Operations",
-      "Incident Response",
-      "Network Security",
-      "Cloud Security",
-      "Web Application Security",
-      "Python",
-      "Bash",
-      "React",
-      "Next.js",
-      "JavaScript",
-      "Wireshark",
-      "Nmap",
-      "Burp Suite",
-      "Splunk"
-    ],
-    "hasCredential": [
-      {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Master of Computer Applications (MCA)",
-        "recognizedBy": {
-          "@type": "Organization",
-          "name": "Manipal University Jaipur"
-        },
-        "dateCreated": "2023"
-      },
-      {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Bachelor of Science",
-        "recognizedBy": {
-          "@type": "Organization",
-          "name": "Swami Vivekananda Subharti University"
-        },
-        "dateCreated": "2019"
-      },
-      {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Cybersecurity Trainee",
-        "recognizedBy": {
-          "@type": "Organization",
-          "name": "Tata Strive | SAP India"
-        },
-        "dateCreated": "2024-09-07"
-      }
-    ],
-    "hasOccupation": [
-      {
-        "@type": "Role",
-        "roleName": "IT Support Engineer",
-        "startDate": "2024-10",
-        "endDate": "2026-08",
-        "description": "Managed core networking, VLANs, VPNs, firewall configuration, and endpoint security at Secure Life HR Service Private Ltd."
-      }
-    ],
-    "sameAs": [
-      "https://www.linkedin.com/in/tusharbasak97/",
-      "https://github.com/tusharbasak97/",
-      "https://tryhackme.com/p/tusharbasak97",
-      "https://medium.com/@tusharbasak97/",
-      "https://tusharbasak97.github.io/link-in-bio-website-dark/",
-    ],
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Tushar Basak Portfolio",
-    "alternateName": "Tushar Basak Cybersecurity Portfolio",
-    "url": "https://tusharbasak.vercel.app/",
-    "description":
-      "Professional portfolio of Tushar Basak, Cybersecurity Analyst and Web Developer specializing in ethical hacking, penetration testing, and secure modern web development",
-    "inLanguage": "en-US",
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Tushar Basak Cybersecurity Services",
-    "description": "Professional cybersecurity consulting services including penetration testing, vulnerability assessment, and security analysis",
-    "provider": {
+const jsonLdData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
       "@type": "Person",
-      "name": "Tushar Basak"
+      "@id": "https://tusharbasak.vercel.app/#person",
+      name: "Tushar Basak",
+      alternateName: ["CyberBasak", "tusharbasak97"],
+      jobTitle: "Cybersecurity Analyst & Full-Stack Web Developer",
+      description:
+        "Cybersecurity Analyst and SOC Analyst specializing in penetration testing, ethical hacking, threat hunting, vulnerability management, SIEM operations, incident response, cloud security (AWS, Azure, GCP), network security, application security, and security compliance.",
+      url: "https://tusharbasak.vercel.app/",
+      image: "https://tusharbasak.vercel.app/assets/images/hero.webp",
+      birthDate: "1997-10-02",
+      nationality: "Indian",
+      address: {
+        "@type": "PostalAddress",
+        addressCountry: "IN",
+        addressRegion: "India",
+      },
+      email: "tusharbasak97@gmail.com",
+      telephone: "+91-8299312126",
+      alumniOf: [
+        {
+          "@type": "CollegeOrUniversity",
+          name: "Manipal University Jaipur",
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          name: "Swami Vivekananda Subharti University",
+        },
+      ],
+      knowsAbout: [
+        "Cybersecurity Analyst",
+        "Penetration Testing",
+        "Ethical Hacking",
+        "Threat Hunting",
+        "Vulnerability Management",
+        "SIEM Operations",
+        "Incident Response",
+        "Network Security",
+        "Cloud Security",
+        "Web Application Security",
+        "Python",
+        "Bash",
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Wireshark",
+        "Nmap",
+        "Burp Suite",
+        "Nessus",
+        "Metasploit",
+        "Splunk",
+        "Wazuh",
+        "Linux",
+        "Endpoint Hardening",
+      ],
+      hasCredential: [
+        {
+          "@type": "EducationalOccupationalCredential",
+          name: "Master of Computer Applications (MCA)",
+          recognizedBy: {
+            "@type": "Organization",
+            name: "Manipal University Jaipur",
+          },
+          dateCreated: "2023",
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          name: "Bachelor of Science",
+          recognizedBy: {
+            "@type": "Organization",
+            name: "Swami Vivekananda Subharti University",
+          },
+          dateCreated: "2019",
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          name: "Cybersecurity Trainee",
+          recognizedBy: {
+            "@type": "Organization",
+            name: "Tata Strive | SAP India",
+          },
+          dateCreated: "2024-09-07",
+          url: "https://tusharbasak.vercel.app/assets/Strive.pdf",
+        },
+      ],
+      hasOccupation: [
+        {
+          "@type": "Role",
+          roleName: "IT Support Engineer",
+          startDate: "2024-10",
+          endDate: "2026-08",
+          hasOccupation: {
+            "@type": "Occupation",
+            name: "IT Support Engineer",
+          },
+          description:
+            "Managed core networking, VLANs, VPNs, firewall configuration, and endpoint security at Secure Life HR Service Private Ltd.",
+        },
+      ],
+      sameAs: [
+        "https://www.linkedin.com/in/tusharbasak97/",
+        "https://github.com/tusharbasak97/",
+        "https://tryhackme.com/p/tusharbasak97",
+        "https://medium.com/@tusharbasak97/",
+        "https://tusharbasak97.github.io/link-in-bio-website-dark/",
+      ],
     },
-    "areaServed": "India",
-    "serviceType": [
-      "Cybersecurity Consulting",
-      "Penetration Testing",
-      "Vulnerability Assessment",
-      "Security Auditing",
-      "Web Application Security",
-      "Network Hardening"
-    ]
-  }
-];
+    {
+      "@type": "ProfilePage",
+      "@id": "https://tusharbasak.vercel.app/#profilepage",
+      url: "https://tusharbasak.vercel.app/",
+      name: "Tushar Basak - Cybersecurity Analyst & Web Developer",
+      mainEntity: { "@id": "https://tusharbasak.vercel.app/#person" },
+      dateModified: "2026-12-25",
+      inLanguage: "en-US",
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tusharbasak.vercel.app/#website",
+      name: "Tushar Basak Portfolio",
+      alternateName: "Tushar Basak Cybersecurity Portfolio",
+      url: "https://tusharbasak.vercel.app/",
+      description:
+        "Portfolio of Tushar Basak, Cybersecurity Analyst and Web Developer specializing in ethical hacking, penetration testing, and secure Next.js, React, and TypeScript web applications.",
+      publisher: { "@id": "https://tusharbasak.vercel.app/#person" },
+      inLanguage: "en-US",
+    },
+    {
+      "@type": "Service",
+      "@id": "https://tusharbasak.vercel.app/#service",
+      name: "Tushar Basak Cybersecurity Services",
+      description:
+        "Cybersecurity consulting services including penetration testing, vulnerability assessment, and security auditing.",
+      provider: { "@id": "https://tusharbasak.vercel.app/#person" },
+      areaServed: "IN",
+      url: "https://tusharbasak.vercel.app/#contact",
+      serviceType: [
+        "Cybersecurity Consulting",
+        "Penetration Testing",
+        "Vulnerability Assessment",
+        "Security Auditing",
+        "Web Application Security",
+        "Network Hardening",
+      ],
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://tusharbasak.vercel.app/#projects-list",
+      name: "Featured Cybersecurity & Web Projects",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "PassG — Password Generator", url: "https://pass-g-kohl.vercel.app" },
+        { "@type": "ListItem", position: 2, name: "TodoPomo", url: "https://tusharbasak97.github.io/todopomo/" },
+        { "@type": "ListItem", position: 3, name: "Tic-Tac-Toe", url: "https://tusharbasak97.github.io/tic-tac-toe/" },
+        { "@type": "ListItem", position: 4, name: "BVDB", url: "https://bvdb.vercel.app/" },
+        { "@type": "ListItem", position: 5, name: "The Vayu Project", url: "https://vayu-azure.vercel.app/" },
+        { "@type": "ListItem", position: 6, name: "Sapna Trading", url: "https://st-plum.vercel.app/" },
+        { "@type": "ListItem", position: 7, name: "New Year Interactive Celebration", url: "https://new-year-delta-eight.vercel.app/" },
+        { "@type": "ListItem", position: 8, name: "AuraStream", url: "https://aurastream-cyan.vercel.app/" },
+        { "@type": "ListItem", position: 9, name: "Elyvix // Genesis", url: "https://elyvix.in" },
+      ],
+    },
+  ],
+};
 
 export default function RootLayout({
   children,
@@ -279,6 +347,12 @@ export default function RootLayout({
           imageSrcSet="/assets/images/hero-sm.webp 512w, /assets/images/hero-md.webp 768w, /assets/images/hero.webp 1024w"
           imageSizes="(max-width: 640px) 256px, (max-width: 768px) 320px, 384px"
           fetchPriority="high"
+        />
+        <link
+          rel="alternate"
+          type="text/plain"
+          href="/llms.txt"
+          title="LLM Summary"
         />
         <script
           id="theme-color-initializer"

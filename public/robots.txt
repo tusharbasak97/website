@@ -1,6 +1,6 @@
 # Robots.txt for Tushar Basak - Cybersecurity Analyst & Web Developer Portfolio
 # https://tusharbasak.vercel.app/
-# Last updated: November 2026
+# Last updated: December 2026
 
 User-agent: *
 Allow: /
@@ -8,6 +8,7 @@ Allow: /assets/
 Allow: /fonts/
 Allow: /favicon.ico
 Allow: /sitemap.xml
+Allow: /llms.txt
 Allow: /.well-known/
 Allow: /site.webmanifest
 Allow: /browserconfig.xml
@@ -45,6 +46,9 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 
@@ -52,6 +56,9 @@ User-agent: PerplexityBot
 Allow: /
 
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
 Allow: /
 
 # Block aggressive scrapers and spambots

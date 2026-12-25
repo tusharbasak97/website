@@ -1,0 +1,39 @@
+# Tushar Basak — Cybersecurity Analyst & Web Developer Portfolio
+
+> Official portfolio of Tushar Basak (@CyberBasak / @tusharbasak97), an India-based Cybersecurity Analyst, IT Support Engineer, and Full-Stack Web Developer specializing in SOC operations, penetration testing, network defense, and secure Next.js/React web applications.
+
+## Canonical Pages & Documents
+- [Portfolio Home](https://tusharbasak.vercel.app/): Profile overview, skills, certifications, 9 featured projects, interactive Linux-style terminal (`#terminal`), and contact form (`#contact`).
+- [Resume (PDF)](https://tusharbasak.vercel.app/assets/resume.pdf): Downloadable resume of Tushar Basak.
+- [Tata Strive | SAP India Certificate (PDF)](https://tusharbasak.vercel.app/assets/Strive.pdf): Verified Cybersecurity Trainee credential (issued September 7, 2024; lifetime validity).
+- [Sitemap](https://tusharbasak.vercel.app/sitemap.xml): Canonical URL and image sitemap.
+- [Security Contact (RFC 9116)](https://tusharbasak.vercel.app/.well-known/security.txt): Responsible disclosure contact details.
+
+## Core Facts & Credentials
+- **Name:** Tushar Basak (alternate handle: CyberBasak, GitHub: `tusharbasak97`)
+- **Location:** India
+- **Education:** Master of Computer Applications (MCA), Manipal University Jaipur (2021–2023, 8.92 CGPA); Bachelor of Science (B.Sc), Swami Vivekananda Subharti University, Meerut (2016–2019, 68.5% Distinction)
+- **Active Credential:** Cybersecurity Trainee — Tata Strive | SAP India (Sep 07, 2024, Lifetime)
+- **2027 Certification Roadmap:** CompTIA Security+, CISSP, GSEC, eJPT, OSCP
+- **Experience:**
+  - IT Support Engineer (Project-Based, Off-Role), Secure Life HR Service Private Ltd. (Oct'24 – Aug'26) — LAN/WAN troubleshooting, VLAN segmentation, VPN, firewalls, Windows 10/11 endpoint hardening, Tier-1/Tier-2 support
+  - Security Consultant, Secure Life HR Service Private Ltd. (Jan'23 – May'24) — SAP enterprise workflows, deployment, configuration, troubleshooting, onboarding
+- **Core Technical Proficiencies:** Network Security (VLANs, VPN, Firewalls, DNS/DHCP), Packet Analysis & Recon (Wireshark, Nmap, tcpdump), Linux & Kali Systems, Python & Bash Scripting, Endpoint Hardening (Windows 10/11, Access Control), Web App Security (Burp Suite, OWASP), Vulnerability Assessment (Nessus, Metasploit), SIEM & Log Triage (Splunk/ELK Basics, Wazuh)
+
+## Featured Projects
+- [PassG — Password Generator](https://pass-g-kohl.vercel.app) ([GitHub](https://github.com/tusharbasak97/passG)): Air-gapped Web Crypto credential suite (v2.0.0) with inclusion-exclusion entropy, EFF/BIP-39 passphrases, Developer Secrets, Username Studio, offline audit + HIBP, and AES-256-GCM vault.
+- [TodoPomo](https://tusharbasak97.github.io/todopomo/) ([GitHub](https://github.com/tusharbasak97/todopomo)): Task list combined with a Pomodoro timer.
+- [Tic-Tac-Toe](https://tusharbasak97.github.io/tic-tac-toe/) ([GitHub](https://github.com/tusharbasak97/tic-tac-toe)): Responsive web game.
+- [BVDB](https://bvdb.vercel.app/) ([GitHub](https://github.com/tusharbasak97/bvdb)): Vedic beads e-commerce platform.
+- [The Vayu Project](https://vayu-azure.vercel.app/) ([GitHub](https://github.com/tusharbasak97/vayu)): Health-tech D2C landing page.
+- [Sapna Trading](https://st-plum.vercel.app/) ([GitHub](https://github.com/tusharbasak97/st)): Industrial B2B trading platform.
+- [New Year Interactive Celebration](https://new-year-delta-eight.vercel.app/) ([GitHub](https://github.com/tusharbasak97/NewYear)): Dual-canvas fireworks and countdown web app with Web Crypto randomness and procedural Web Audio.
+- [AuraStream](https://aurastream-cyan.vercel.app/) ([GitHub](https://github.com/tusharbasak97/AuraStream)): Zero-server local audiobook and focus audio PWA with Float64 AudioWorklet dual-deck crossfade, IndexedDB storage, Player Lock, and Pomodoro timer.
+- [Elyvix // Genesis](https://elyvix.in) ([GitHub](https://github.com/tusharbasak97/elyvix)): Sovereign academy platform for Cloud Engineering, Network Automation, and Offensive Cyber Operations.
+
+## Contact & Profiles
+- Email: `tusharbasak97@gmail.com`
+- LinkedIn: https://www.linkedin.com/in/tusharbasak97/
+- GitHub: https://github.com/tusharbasak97/
+- TryHackMe: https://tryhackme.com/p/tusharbasak97
+- Medium: https://medium.com/@tusharbasak97/

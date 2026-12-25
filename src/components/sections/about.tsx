@@ -417,12 +417,19 @@ export function AboutSection({ includeContact = false }: AboutSectionProps) {
               key={skill.name}
               className="skill-card-item p-5 rounded-2xl bg-card border border-border shadow-sm hover:border-skin/50 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group"
             >
-              <div className="flex justify-between items-center mb-2.5">
-                <span className="font-bold text-base sm:text-lg text-foreground flex items-center gap-2 group-hover:text-skin transition-colors">
-                  <FontAwesomeIcon icon={faTerminal} className="h-3.5 w-3.5 text-skin" />
-                  {skill.name}
-                </span>
-                <span className="skill-counter text-sm font-mono font-bold text-skin origin-right">
+              <div className="flex justify-between items-start gap-3 mb-2.5">
+                <div className="min-w-0">
+                  <span className="font-bold text-base sm:text-lg text-foreground flex items-center gap-2 group-hover:text-skin transition-colors">
+                    <FontAwesomeIcon icon={faTerminal} className="h-3.5 w-3.5 text-skin shrink-0" />
+                    <span>{skill.name}</span>
+                  </span>
+                  {skill.tools ? (
+                    <p className="mt-1 pl-[22px] text-xs font-mono text-muted-foreground">
+                      {skill.tools}
+                    </p>
+                  ) : null}
+                </div>
+                <span className="skill-counter text-sm font-mono font-bold text-skin origin-right shrink-0">
                   0%
                 </span>
               </div>

@@ -5,7 +5,7 @@
   <!-- Main Canonical Landing Page -->
   <url>
     <loc>https://tusharbasak.vercel.app/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -56,14 +56,14 @@
     <image:image>
       <image:loc>https://tusharbasak.vercel.app/assets/images/portfolio/elyvix.webp</image:loc>
       <image:title>Elyvix // Genesis - Sovereign Cloud &amp; Cyber Academy</image:title>
-      <image:caption>Next-generation platform for Cloud Engineering, Network Automation, and Offensive Cyber Operations</image:caption>
+      <image:caption>Sovereign academy platform for Cloud Engineering, Network Automation, and Offensive Cyber Operations</image:caption>
     </image:image>
   </url>
 
   <!-- Professional Resume Document -->
   <url>
     <loc>https://tusharbasak.vercel.app/assets/resume.pdf</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -71,7 +71,7 @@
   <!-- Tata Strive | SAP India Cybersecurity Trainee Certificate -->
   <url>
     <loc>https://tusharbasak.vercel.app/assets/Strive.pdf</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
